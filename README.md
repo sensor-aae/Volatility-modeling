@@ -1,5 +1,9 @@
 # Volatility Modeling with ARCH/GARCH
- 
+
+## License and commercial use
+
+Amanda Achiangia reserves all rights to her original project materials. Commercial use requires her prior express written permission. See the [license](LICENSE) for details.
+
 **GARCH(1,1) conditional volatility estimation on S&P 500 returns**
  
 ![Python](https://img.shields.io/badge/Python-3.10%2B-blue)
